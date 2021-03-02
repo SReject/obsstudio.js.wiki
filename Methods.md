@@ -23,7 +23,7 @@ Attaches an event listener that will be called when the event occurs
 
 
 ### `.once(eventName : string, handler : function)` : *void*
-Alias for [.on]()(eventName, handler, true)
+Alias for [.on](#oneventname--string-handler-function-once--boolean--true--void)(eventName, handler, true)
 
 
 ### `.off(eventName : string, handler: function, once? : boolean = true)` : *void*
@@ -39,4 +39,4 @@ Listeners are removed in reverse order of which they were added
 
 
 ### `.onceOff(eventName : string, handler : function)` : *void*
-Alias for [.off]()(eventName, handler, true)`  
+Alias for [.off](#offeventname--string-handler-function-once--boolean--true--void)(eventName, handler, true)`  
