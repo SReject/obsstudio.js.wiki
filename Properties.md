@@ -7,7 +7,7 @@ The OBS Browser version
 ### `.libraryVersion` - *string*
 The obsstudio.js library version
 
-### `.state` - [*ObsState*]()
+### `.state` - [*StateObject*]()
 The current state of obs as tracked by the library
 
 ### `.isReady` - *promise*
