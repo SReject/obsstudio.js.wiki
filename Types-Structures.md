@@ -25,10 +25,10 @@ Details the current state of the OBS-Browser and obsstudio.js
 ### `StateEnum`
 A numerical representation of the current state of a subject
 
-| Value | Indicates                                                 |
-|-------|-----------------------------------------------------------|
-| 0     | The subject is inactive, stopping or otherwise not in use |
-| 1     | The subject is in the process of being started            |
-| 2     | The subject has started and is currently running          |
-| 3     | The subject is in the process of being stopped            |
+| Value | Indicates                                                |
+|-------|----------------------------------------------------------|
+| 0     | The subject is inactive, stopped or otherwise not in use |
+| 1     | The subject is in the process of being started           |
+| 2     | The subject has started and is currently running         |
+| 3     | The subject is in the process of being stopped           |
 
