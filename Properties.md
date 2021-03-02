@@ -14,7 +14,7 @@ The current state of obs as tracked by the library
 A promise that resolves once the library has received the current scene and status from the OBS Browser interface
 
 ### `.STATE` - *enumerate*
-A list of const enumerate values indicative of the current state(starting, started, stopping, stopped) of various OBS features.  
+A list of human-readable values of the [`StateEnum`](Types-Structures#stateenum)
 This is provided so as to keep "magic numbers" out of code.
 
 ```js
