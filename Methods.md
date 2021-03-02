@@ -1,10 +1,10 @@
 The following is a list of methods of the window.obsstudio object.
 
-### `.getCurrentScene()` : *Promise<[SceneObject]()>*
+### `.getCurrentScene()` : *Promise<[SceneObject](Types-Structures#sceneobject)>*
 Returns a promise the retrieves the current scene from the OBS Browser interface. Scripts shouldn't have to call this as the current scene is tracked and made available via `obsstudio.state`.
 
 
-### `.getStatus()` : *Promise<[StateObject]()>*
+### `.getStatus()` : *Promise<[StateObject](Types-Structures#stateobject)>*
 Returns a promise the retrieves the current status from the OBS Browser interface. Scripts shouldn't have to call this as the current state is tracked and made available via `obsstudio.state`.
 
 
@@ -17,7 +17,7 @@ Attaches an event listener that will be called when the event occurs
 
 | Arg         |   Type   |          Required         | Description                                                 |
 |-------------|:--------:|:-------------------------:|-------------------------------------------------------------|
-| `eventName` |  string  |            yes            | The [event]() to listen for                                 |
+| `eventName` |  string  |            yes            | The [event](events) to listen for                                 |
 | `handler`   | function |            yes            | The handler function to call when the event occurs          |
 | `once`      | boolean  | no<br>defaults to `false` | If true, the handler will be removed after the event occurs |
 
@@ -33,7 +33,7 @@ Listeners are removed in reverse order of which they were added
 
 | Arg         |   Type   |          Required         | Description                                                 |
 |-------------|:--------:|:-------------------------:|-------------------------------------------------------------|
-| `eventName` |  string  |            yes            | The [event]() to listen for                                 |
+| `eventName` |  string  |            yes            | The [event](events) to listen for                                 |
 | `handler`   | function |            yes            | The handler function to call when the event occurs          |
 | `once`      | boolean  | no<br>defaults to `false` | If true, the handler will be removed after the event occurs |
 
