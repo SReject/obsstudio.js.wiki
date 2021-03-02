@@ -10,7 +10,7 @@ The obsstudio.js library version
 ### `.isReady` - *promise*
 A promise that resolves once the library has received the current scene and status from the OBS Browser interface
 
-### `.state` - [*StateObject*]()
+### `.state` - [*StateObject*](Types-Structures#stateobject)
 The current state of obs as tracked by the library
 
 ### `.STATE` - *Object\<key:[StateEnum](Types-Structures#stateenum)>*
